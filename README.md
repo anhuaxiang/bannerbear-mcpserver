@@ -1,4 +1,4 @@
-# Apollo.io MCP
+# Bannerbear MCP
 
 This project provides an MCP server that exposes the Bannerbear API functionalities as tools.
 It allows you to interact with the Bannerbear API using the Model Context Protocol (MCP).
